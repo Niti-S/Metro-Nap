@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Metro Nap</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h1>🚇 Metro Nap</h1>
+  <p>Aqua Line (Noida). Pick your stations and sleep peacefully.</p>
+
+  <label for="fromSelect">Boarding station</label>
+  <select id="fromSelect"></select>
+
+  <label for="toSelect">Exit station</label>
+  <select id="toSelect"></select>
+
+  <button id="startBtn">Start Journey</button>
+  <button id="testBtn" class="test">Test the alarm sound (3 sec)</button>
+
+  <div id="result" class="hidden">
+    <div id="message"></div>
+    <div id="countdown">--:--</div>
+    <button id="stopBtn" class="stop">Stop / Cancel</button>
+  </div>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
